@@ -8,12 +8,3 @@ body {
   background-color: #f4f6f8;
   font-family: sans-serif;
 }
-
-.card {
-  border-radius: 10px;
-  transition: 0.2s;
-}
-
-.card:hover {
-  transform: scale(1.02);
-}
